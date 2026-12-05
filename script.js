@@ -150,7 +150,7 @@ function renderCard(){
 }
 
 function scrollToloveCounter(){
- $('#loveCounter').scrollIntoView({
+ $('#memories').scrollIntoView({
    behavior:'smooth',
    block:'start'
  });
